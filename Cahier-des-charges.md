@@ -1,10 +1,4 @@
 # Cahier des charges  Projet Java EE - Sit’n Beer 
- 
-Nom du projet :​ Sit'n Beer 
-Membres et classe :  
-* Capocasale Romain, INF3dlma 
-* Freiburghaus Jonas, INF3dlma 
-* Moulin Vincent, INF3dlma 
 
 ## Description :
 
