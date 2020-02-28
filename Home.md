@@ -8,26 +8,26 @@
     * Prénom
     * Nom
     * Password
+	* Role
+	* Active
+* Role
+	* id
+	* role
 * Bières
     * beer_id
     * bar_id
     * Nom
-    * Fabriquant -> faut-il le sortir ??
+    * Fabriquant
     * Prix
     * Volume (alcool)
     * Volume (quantité)
     * stock
-* User_bar
-    * user_id
-    * bar_id
 * Bar
     * bar_id
+	* user_id
     * Nom
     * Adresse
     * Nombre de table dispo
-* Bar_Biere
-    * beer_id
-    * bar_id
 * Commandes
     * Commande_id
     * User_id
@@ -35,11 +35,9 @@
     * Table (Contraintes <= Bar.NombreTable)
     * status_service (bière reçu ou non)
 
-
-**A voir avec le prof pour les commandes**
-
 ## Les contrôleurs
 
+* HomeController
 * BarController
 * BeerController
 * CommandController
@@ -73,31 +71,31 @@
 
 ### Visitors
 
-* /login
+* /login -> UserController, {get, post}
     * Connection
-* /register
+* /register -> UserController, {get, post}
     * Création de compte
-* /search/beer/{research parameters}
+* /beer/search -> BeerController, {get}
     * Recherche de bières par divers filtres
-* /search/bar/{research parameters}
+* /bar/search -> BarController, {get}
     * Recherche de bar par divers filtres
-* /bar/{bar_id}
+* /bar/{bar_id} -> BarController, {get}
     * Afficher le menu du bar
 
 ### Client
 
-* /add_command
+* /command/create -> CommandController, {post}
     * Ajouter une commande
-* /command -> utiliser l'id du user pour créer la page
+* /command/client -> CommandController, {get} (utiliser l'id du user pour créer la page)
     * Lister les commandes
 
 ### Enterprise
 
-* /add_bar
+* /bar/create -> BarController -> {get, post}
     * Ajouter un bar
-* /add_beer
+* /beer/create -> BeerController -> {get, post}
     * Ajouter une bière
-* /commands -> utiliser l'id du bar dont le user fait partie
+* /command/bar -> CommandController, {get} (utiliser l'id du bar dont le user fait partie)
     * Lister les commandes d'un bar, avec possibilité de les gérer
 
 ## Les dev tools
