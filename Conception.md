@@ -1,5 +1,16 @@
 # Projet JEE architecture
 
+## Permission
+* home -> tout le monde
+* showBars -> tout le monde
+* showBeers -> tout le monde
+* createBar -> accessible entreprise
+* createBeer -> accessible entreprise
+* createOrder -> accesible client
+* viewOrder(client) -> accessible client
+* viewOrder(entreprise) -> accessible entreprise
+* viewHistory(entreprise) -> accessible entreprise
+
 ## Les modèles (tables)
 
 * Users
